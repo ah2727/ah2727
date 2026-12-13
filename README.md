@@ -225,9 +225,9 @@ Software Engineering
 
 [![GitHub](https://img.shields.io/badge/Open_Source-Mana_Platform-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manaplatform)
 
-[![AI Agent Development](https://img.shields.io/badge/AI_Agent_Development-0F172A?style=for-the-badge&logoColor=white)](https://manadev.net/ai-agent-development-shiraz)
+[![AI Agent Development](https://img.shields.io/badge/AI%20Agent-Development-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8)](https://manadev.net/ai-agent-development-shiraz)
 
-[![Business Automation](https://img.shields.io/badge/Business_Automation-0F172A?style=for-the-badge)](https://manadev.net/ai-business-automation)
+[![Business Automation](https://img.shields.io/badge/Business-Automation-0F172A?style=for-the-badge&logo=n8n&logoColor=38BDF8)](https://manadev.net/ai-business-automation)
 
 </div>
 
